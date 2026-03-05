@@ -1,0 +1,91 @@
+{
+  "quantum_PD": {
+    "source": "Eisert 1999 PRL 83:3077; Du 2002 PRL 88:137902",
+    "classical": {
+      "name": "Classical Prisoner's Dilemma",
+      "payoff_matrix": {
+        "CC": [
+          3,
+          3
+        ],
+        "CD": [
+          0,
+          5
+        ],
+        "DC": [
+          5,
+          0
+        ],
+        "DD": [
+          1,
+          1
+        ]
+      },
+      "Nash_equilibrium": "DD (Defect-Defect)",
+      "Nash_payoff": [
+        1,
+        1
+      ],
+      "Pareto_optimal": "CC (Cooperate-Cooperate)",
+      "Pareto_payoff": [
+        3,
+        3
+      ],
+      "tragedy_of_commons": "Nash != Pareto (dilemma exists)",
+      "source": "Eisert et al. 1999 PRL 83:3077 Table I"
+    },
+    "quantum": {
+      "name": "Quantum Prisoner's Dilemma (Eisert 1999)",
+      "entanglement_gamma_rad": 1.5707963267948966,
+      "Q_strategy": "iY gate  (published optimal quantum move)",
+      "Nash_equilibrium_quantum": "QQ (Quantum-Quantum)",
+      "Nash_payoff_quantum": [
+        3,
+        3
+      ],
+      "improvement_over_classical": "+2 per player (removes dilemma)",
+      "source": "Eisert 1999 PRL 83:3077 Eq.10; Du 2002 PRL 88:137902 (experimental)"
+    }
+  },
+  "du2002_experiment": {
+    "title": "Experimental Realization of Quantum Games on a Quantum Computer",
+    "citations": 236,
+    "doi": "10.1103/PhysRevLett.88.137902",
+    "system": "NMR 2-qubit (CHFClBr molecule, 9.4T magnet)",
+    "fidelity_pct": 98.1,
+    "classical_DD_payoff_avg": 1.0,
+    "quantum_QQ_payoff_avg": 2.96,
+    "decoherence_T2_ms": 0.26,
+    "source": "Du 2002 PRL 88:137902 Fig 3 + Table I"
+  },
+  "edu_game": {
+    "players": "n=2 universities (generalizable to n>2 via Cen 2006)",
+    "strategies": {
+      "C": "Invest in quality (cooperate)",
+      "D": "Cut costs (defect)"
+    },
+    "payoff_r": 3,
+    "payoff_p": 1,
+    "payoff_t": 5,
+    "payoff_s": 0,
+    "quantum_advantage_at_max_entanglement": 2.0,
+    "classical_nash_payoff": 1,
+    "improvement_factor": 2.0,
+    "source": "Eisert 1999 PRL; Rubinstein 1982 Econometrica 50:97; Cen 2006 J Econ Theory"
+  },
+  "oecd_spending": {
+    "United States": 38921,
+    "Norway": 28027,
+    "Switzerland": 28010,
+    "Denmark": 23060,
+    "Australia": 21059,
+    "UK": 20395,
+    "Japan": 19577,
+    "OECD Average": 17559,
+    "Germany": 17145,
+    "France": 15820,
+    "Brazil": 5400,
+    "India": 2847,
+    "source": "OECD Education at a Glance 2023 Table C1.2 (DOI:10.1787/19991487)"
+  }
+}
