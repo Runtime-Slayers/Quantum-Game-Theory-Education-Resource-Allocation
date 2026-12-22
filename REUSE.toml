@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Quantum-Game-Theory-Education-Resource-Allocation"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Quantum-Game-Theory-Education-Resource-Allocation)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Quantum-Game-Theory-Education-Resource-Allocation"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "LicenseRef-Proprietary"
